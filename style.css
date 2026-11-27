@@ -1,0 +1,171 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F2E9D8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* CABEÇALHO */
+header {
+    background-color: #15342D;
+    color: white;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #A8B89A;
+}
+
+/* BANNER PRINCIPAL */
+#inicio {
+    background: linear-gradient(
+        rgba(21, 52, 45, 0.65),
+        rgba(21, 52, 45, 0.65)
+    ),
+    url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+    background-size: cover;
+    background-position: center;
+    min-height: 420px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+}
+
+#inicio h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    color: white;
+}
+
+#inicio p {
+    font-size: 18px;
+    max-width: 600px;
+}
+
+/* DESTINOS */
+#destinos {
+    padding: 60px 8%;
+}
+
+#destinos h2,
+#sobre h2 {
+    font-size: 30px;
+    color: #15342D;
+    margin-bottom: 30px;
+}
+
+article {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+article h3 {
+    color: #15342D;
+    margin-bottom: 10px;
+}
+
+/* SOBRE */
+#sobre {
+    padding: 50px 8%;
+    background-color: white;
+}
+
+/* RODAPÉ */
+footer {
+    background-color: #15342D;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    #inicio h2 {
+        font-size: 30px;
+    }
+}
+
+/* CONTAINER DOS DESTINOS */
+.destinos-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* CARTÕES */
+.card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    padding: 0;
+    transition: 0.3s;
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-conteudo {
+    padding: 20px;
+}
+
+.card-conteudo h3 {
+    color: #15342D;
+    margin-bottom: 10px;
+}
+
+/* AJUSTE PARA CELULARES */
+@media (max-width: 600px) {
+    .destinos-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
